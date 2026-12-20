@@ -2,6 +2,8 @@
 
 **Wisata dan cek kesiapan visa untuk paspor Indonesia.** Pilih destinasi dari rekomendasi, lihat jarak, biaya, dan larangan di globe interaktif, lalu cek seberapa siap profilmu sebelum membayar biaya visa.
 
+**Coba langsung: [visakan-eta.vercel.app](https://visakan-eta.vercel.app)**
+
 Aplikasi Flutter untuk Android, iOS, dan web. Kode sumbernya ada di repositori privat. Repositori ini berisi showcase.
 
 ![Promo Visakan](assets/promo.gif)
